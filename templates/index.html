@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Detection Lab</title>
+    <style>
+        /* Simple, clean styling for a lab environment */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 50px;
+            margin: 0;
+        }
+
+        .srn-header {
+            color: #555;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .main-title {
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 80%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="srn-header">SRN:PES2UG23CS107</div>
+
+    <h1 class="main-title">Spam Detection using ML (Dockerized)</h1>
+
+    <div class="container">
+        <form action="/predict" method="POST">
+            <input type="text" name="message" placeholder="Type your message here..." required>
+            <br>
+            <button type="submit">Check for Spam</button>
+        </form>
+    </div>
+
+</body>
+</html>
